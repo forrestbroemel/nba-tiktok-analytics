@@ -66,12 +66,12 @@ These findings describe this sample of posts and should not be interpreted as gu
 
    `pip install -r requirements.txt`
 
-3. Run the Python script from the project directory:
+3. Run the Python script from the main project directory:
 
    `python notebooks/tiktok_analytics.py`
 
-4. Make sure the Excel dataset is located in the `data/` folder and that the file path in the script matches its location.
+4. Keep the original folder structure intact, with the Excel dataset inside the `data/` folder.
 
 ## Purpose
 
-This project was developed to apply Python and data analytics skills to a real-world sports content dataset. It combines my experience creating and monetizing NBA content with my interest in sports analytics and data-driven decision-making.
+This project analyzes 93 posts from my NBA-focused TikTok account using actual post-level performance and creator monetization data. The analysis explores relationships between content type, audience engagement, video performance, and creator earnings.
