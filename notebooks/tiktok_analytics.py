@@ -174,7 +174,7 @@ def charts(df):
     plt.show()
 
 def main():
-    file_path = 'nba_tiktok_analytics_template_with_rewards.xlsx' #make sure it matches
+    file_path = '../data/nba_tiktok_analytics_template_with_rewards.xlsx' #make sure it matches
     try:
         df = pd.read_excel(file_path) #try/except
         clean_data(df)
